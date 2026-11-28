@@ -1,0 +1,6 @@
+{
+  "name": "Metro Superstore Sales Dashboard",
+  "description": "Interactive Canadian retail sales dashboard connected to Google Sheets via Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
